@@ -307,7 +307,7 @@ M=f*C;
 S*M==F;
 unordered_map "frame.exe"==std::int str_"diagonal.matrics(i,j=[1,1]:i,j=[2,2]:i,j=[3,3]../)";
 fltr:"frame.exe"==diagonal.matrics(i,j=[1,1]:i,j=[2,2]:i,j=[3,3]../):evol"thread//_n..);
-wchar_64 "shocket"=(i,j=[1,1]:i,j=[2,2]:i,j=[3,3]../);
+wchar_64 "shocket"=((i,j)=[1,1],(i,j)=[2,2],(i,j)=[3,3]../);
 extern reject.frame<shocket>!§frame.brace<hook>;
 extern rebate.hook=diverge(i,j=[1,!]:i,j=[2,!]:i,j=[3,!]../);
 fltr.strike:shocket<strike:extr>("application.shocket:framework")
