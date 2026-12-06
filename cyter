@@ -430,14 +430,14 @@ Exe1::
 invoke:"emul(dispair_augment_impl)"
 
 }
-sleep:1
+switch_sleep:1
 {
 {
 Base.ramp.relocator=dir.data.modifier;
 Header.bang.(least:string)=data.conj::&str{ };
 conjunc.data=cascade::(&str{}{}).rejoice;
 }
-hop:2
+switch_hop:2
 New.buff.assign=virtual.mem:cache.gene;
 Header.trace.parameter=(lib.sync.update);
 load.data.lib=streched.<"new.upgrades">;
@@ -479,20 +479,20 @@ Z=6.0f;
 'F'×[X.Y.Z]==2[S×M*(sin⁶i+cos⁶j)×(i×j)];
 Gradient.motion.Edge(motion.edge:K)==(("[--X++]","[--Y++]","[--Z++]")[i×j]"):K;
 insulate@//*(cyter.concatinate.phrase$:uf8<<![hex]<<!:'bin')_quark.neper_cross;
-pix.ln<"★№№№‡"=RX:(@mcp@nmtp@http\\base64\\base32\\base16\\&:HASH\\:SHA'{_}'/formatt>>>/n++./">);
+pix.ln<"★№№№‡"=RX:(@dDevice@device:MAC@user.device\\base64\\base32\\base16\\&:HASH\\:SHA'{_}'/formatt>>>/n++./">);
 }
 bootstrap.frame(.evol)
 {
-test_init(&Graph.[F]<<"_.gnu,_.gpu.io"<<())
+test_init(Graph[F]<<"_.gnu,_.gpu.io"<<())
 {
 recursive.immut@/frame/*(cyter:trace.concatinate_paths$:u8<<![hex]<<!:'bin!())
-bitmap.ln<"★№№№‡"=RX:(HTML\\utf-8\\base64\\base32\\base16\\&:HASH\\:SHA'{_}'/formatt>>>/n++./">);
+bitmap.ln<"★№№№‡"=RX:(@devices\\utf-8\\base64\\base32\\base16\\&:HASH\\:SHA'{_}'/formatt>>>/n++./">);
  }
 }
 breach
 {
 insulate@/breach/*(public.hook.paths$:u8<<![hex]<<!:'bin!())
-tracemap.ln<"extricate.trace★№№№‡"=RX:(HTML\\utf-8\\base64\\base32\\base16\\&:HASH\\:SHA'{_}'/formatt>>>/n++./">);
+tracemap.ln<"extricate.trace★№№№‡"=RX:(@dDevice\\utf-8\\base64\\base32\\base16\\&:HASH\\:SHA'{_}'/formatt>>>/n++./">);
 }
 
 autobreach.clatter(exe:convent_loop)
@@ -507,7 +507,7 @@ castprod.outdef(store:container.evol)
 {
 autorepeat.procexe(install:proc.dir)
 autostatic.parsedynamic(lexical-pleoisynchronus/.algo)
-autosync.linkbuffer[std::dyn_buffer[Graph.F]]
+autosync.linkbuffer(std::dyn_buffer:Graph.[F])
 {
 Auto_linkstate(codestatic:enum)
 std::dyn_buffer[Graph.F]
