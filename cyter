@@ -1,4 +1,4 @@
-./autosync.linkbuffer<custom:server.node_reboot.*Tx*Rx/static_install/.dll>
+./autosync.linkbuffer<custom:private.node*dDevice_reboot.*Tx*Rx/static_install/.sll||.dll>
 
 using_stdbuffer_namespace;
 using_stdflag_namespace;
