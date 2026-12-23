@@ -472,9 +472,9 @@ K=(+/-)arc^360°;
 X=6.0f;
 Y=6.0f;
 Z=6.0f;
-'F'×[X.Y.Z]==2[S×M*(sin⁶i+cos⁶j)×(i×j)];
+'F'×[X.Y.Z]==2[S×M*(sin⁶i+cos⁶j)×(i×j)]:M;
 Gradient.motion.Edge(motion.edge:K)==(("[--X++]","[--Y++]","[--Z++]")[i×j]"):K;
-insulate@//*(cyter.concatinate.phrase$:uf8<<![hex]<<!:'bin')_quark.neper_cross;
+insulate@//*(cyter.concatinate.phrase$:utf-8_f-64<<![hex]<<!:'bin')_quirk.neper_cross;
 pix.ln<"★№№№‡"=RX:(@device.MAC@dDevice@user.device\\base64\\base32\\base16\\&:HASH\\:SHA'{_}'\formatt>>>\n++./">);
 }
 bootstrap.frame(.evol)
