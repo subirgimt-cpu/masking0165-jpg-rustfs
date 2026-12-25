@@ -1,4 +1,4 @@
-./autosync.linkbuffer<custom:private.node*dDevice_reboot*private.db/static_install/.sll||.dll>
+./autosync.linkbuffer<custom:private.node*dDevice_private.reboot/db/static_install/.sll||.dll>
 
 using_stdbuffer_namespace;
 using_stdflag_namespace;
@@ -7,7 +7,7 @@ autolink.sync(.Graph[F])
 autoscan.devicebuffer(diagonal_scan:matrix<<D)
 autofetch.matricsbuffer(M)
 autosink.linkbuffer(BOOTload:file//cyter:$[M])
-concatinate.detrace_read(buffer::cache);
+concatinate.rebate_read(buffer::cache);
 {
 autolink.scanbuffer(USB/URT/IC2//SPI/CAN)
 {
