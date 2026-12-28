@@ -528,3 +528,7 @@ quirk.code_unhinge.transpose("https://github.com/masking0165-hub-boop/Tangle/new
 }
 quirk.code_unhinge.transpose("stop:vending/resource_none\return\cyter")
 }
+linkstate.codestatic(scrambling_input.remote)
+{
+static meta_detoxicate.input(_o/!0?/?_);
+}
